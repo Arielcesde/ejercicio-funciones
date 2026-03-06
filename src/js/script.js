@@ -12,8 +12,9 @@ function calcularAuxilioTransporte(){
 
 function calcularValorHorasExtras(){
 
+    
 }
 
 function calcularDeducciones(){
-    
+
 }
